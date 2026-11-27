@@ -3,8 +3,16 @@
   "name": "io.github.theluckystrike/dscr-loan-calculator-mcp",
   "title": "DSCR Loan Calculator",
   "description": "DSCR loan calculator for rental property: DSCR, lender tiers, max loan, rent needed, amortization.",
-  "version": "1.0.0",
-  "websiteUrl": "https://dscrradar.com/dscr-loan-calculator/",
-  "repository": { "url": "https://github.com/theluckystrike/dscr-loan-calculator-mcp", "source": "github" },
-  "remotes": [ { "type": "streamable-http", "url": "https://dscr-loan-calculator-mcp.lipmichal.workers.dev/mcp" } ]
+  "version": "1.0.1",
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/dscr-loan-calculator-mcp/",
+  "repository": {
+    "url": "https://github.com/theluckystrike/dscr-loan-calculator-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://dscr-loan-calculator-mcp.lipmichal.workers.dev/mcp"
+    }
+  ]
 }
